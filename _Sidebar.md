@@ -1,18 +1,25 @@
-### [HOME](https://github.com/boostcampwm2025/web30-boostcamp/wiki)
+## 📚 [Wiki Home](https://github.com/boostcampwm2025/web30-boostcamp/wiki)
 
-### 프로젝트 가이드
-- [그라운드룰](https://github.com/boostcampwm2025/web30-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
-- [Git 컨벤션]()
+---
 
-### 회의록
-<details>
-<summary>
-1week
-</summary>
-<ul>
-<li>
-<a href="https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.09">25.12.09</a>
-<a href="https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.10">25.12.10</a>
-</li>
-</ul>
+## 📋 프로젝트 가이드
+- 📌 [그라운드룰](https://github.com/boostcampwm2025/web30-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+- 🔀 [Git 컨벤션](https://github.com/boostcampwm2025/web30-boostcamp/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+---
+
+## 📝 회의록
+
+<details open>
+<summary><b>📅 Week 1</b></summary>
+
+- [2025.12.09](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.09)
+- [2025.12.10](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.10)
+
 </details>
+
+---
+
+## 🔗 유용한 링크
+- [GitHub Repository](https://github.com/boostcampwm2025/web30-boostcamp)
+- [Notion](https://www.notion.so/web30-2c319e920f6080b2908dfb28ba83275a?source=copy_link)
