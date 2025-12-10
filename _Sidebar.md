@@ -12,6 +12,7 @@
 <ul>
 <li>
 <a href="https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.09">25.12.09</a>
+<a href="https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.10">25.12.10</a>
 </li>
 </ul>
 </details>
