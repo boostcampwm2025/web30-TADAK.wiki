@@ -16,6 +16,7 @@
 - [2025.12.09](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.09)
 - [2025.12.10](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.10)
 - [2025.12.11](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.11)
+- [2025.12.15](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.15)
 
 </details>
 
