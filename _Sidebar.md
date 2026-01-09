@@ -40,6 +40,7 @@
 - [2026.01.05](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.05)
 - [2026.01.06](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.06)
 - [2026.01.07](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.07)
+- [2026.01.08](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.08)
 
 </details>
 
