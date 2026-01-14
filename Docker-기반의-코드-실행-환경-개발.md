@@ -159,4 +159,4 @@ const child = spawn(
 - OUTPUT_LIMIT_EXCEEDED: 출력값 비상식적 과다 (1MB 초과)
 - INTERNAL_ERROR: 시스템 내부 오류로 실행 실패
 
-#### 관련 PR: #134
+#### 관련 PR: https://github.com/boostcampwm2025/web30-TADAK/pull/134
