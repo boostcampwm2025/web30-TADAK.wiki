@@ -1,10 +1,10 @@
-## ⛳️ [Wiki Home](https://github.com/boostcampwm2025/web30-boostcamp/wiki)
+## ⛳️ [Wiki Home](https://github.com/boostcampwm2025/web30-TADAK/wiki)
 
 ---
 
 ## 📋 프로젝트 가이드
-- 📌 [그라운드룰](https://github.com/boostcampwm2025/web30-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
-- 🔀 [Git 컨벤션](https://github.com/boostcampwm2025/web30-boostcamp/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 📌 [그라운드룰](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+- 🔀 [Git 컨벤션](https://github.com/boostcampwm2025/web30-TADAK/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ---
 
@@ -18,9 +18,9 @@
 <details open>
 <summary><b>📅 Week 1</b></summary>
 
-- [2025.12.09](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.09)
-- [2025.12.10](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.10)
-- [2025.12.11](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.11)
+- [2025.12.09](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.09)
+- [2025.12.10](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.10)
+- [2025.12.11](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.11)
 
 
 </details>
@@ -28,8 +28,8 @@
 <details open>
 <summary><b>📅 Week 2</b></summary>
 
-- [2025.12.15](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.15)
-- [2025.12.16](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2025.12.16)
+- [2025.12.15](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.15)
+- [2025.12.16](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.16)
 
 
 </details>
@@ -37,11 +37,11 @@
 <details open>
 <summary><b>📅 Week 3</b></summary>
 
-- [2026.01.05](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.05)
+- [2026.01.05](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.05)
 - [2026.01.06](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.06)
-- [2026.01.07](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.07)
-- [2026.01.08](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.08)
-- [2026.01.09](https://github.com/boostcampwm2025/web30-boostcamp/wiki/2026.01.09)
+- [2026.01.07](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.07)
+- [2026.01.08](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.08)
+- [2026.01.09](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.09)
 
 </details>
 
@@ -55,5 +55,5 @@
 ---
 
 ## 🔗 유용한 링크
-- [GitHub Repository](https://github.com/boostcampwm2025/web30-boostcamp)
+- [GitHub Repository](https://github.com/boostcampwm2025/web30-TADAK)
 - [Notion](https://www.notion.so/web30-2c319e920f6080b2908dfb28ba83275a?source=copy_link)
