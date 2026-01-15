@@ -8,6 +8,11 @@
 
 ---
 
+## ✅ 데이터 구조
+- [ERD](https://github.com/boostcampwm2025/web30-TADAK/wiki/ERD)
+
+---
+
 ## 📚 개발 일지
 - [개발 일지](개발-일지)
 
