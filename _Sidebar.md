@@ -53,6 +53,7 @@
 <details open>
 <summary><b>📅 Week 4</b></summary>
 
+- [2026.01.12](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.12)
 - [2026.01.13](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.13)
 - [2026.01.14](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.14)
 - [2026.01.15](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.15)
