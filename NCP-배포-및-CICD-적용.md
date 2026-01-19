@@ -272,3 +272,53 @@ pnpm --filter ./apps/web... build
 sudo rsync -av --delete /root/web30-boostcamp/apps/web/dist/ /var/www/port30/web/
 docker-compose -f docker-compose.prod.yml up -d --build
 ```
+## HTTPS 적용
+Certbot(Let's Encrypt)을 사용하여 NCP 서버에 HTTPS를 적용하고, 보안 연결을 강제하도록 설정하는 것을 목표로 한다.
+
+### 1. 가비아에서 도메인 등록
+http://www.tadak.site/
+
+<img width="698" height="238" alt="image" src="https://github.com/user-attachments/assets/9afb3a07-fe40-46c7-9f1e-944aa587dfad" />
+
+
+### 2. 서버 내 Certbot 설치 및 인증서 발급
+- 서버에 SSH로 접속하여 다음 명령어를 실행한다.
+    ```
+    sudo apt update
+    sudo apt install certbot python3-certbot-nginx -y
+    # 인증서 발급 (도메인이 준비된 후 실행)
+	sudo certbot --nginx -d tadak.site -d www.tadak.site
+    ```
+
+### 2. Nginx 설정 업데이트
+- HTTPS(443 포트) 설정을 추가하고, HTTP(80 포트)로 들어오는 요청을 HTTPS로 자동 리다이렉트한다.
+- apps/web/nginx.conf 및 서버의 `/etc/nginx/sites-enabled/default`를 업데이트한다.
+```nginx
+server {
+	listen 80;
+	server_name tadak.site www.tadak.site;
+	#...생략
+}
+```
+
+### 3. 환경 변수 업데이트
+- root/.env.production.example 및 실서버의 `.env.production` 파일 내 URL 정보를 `https://`로 변경한다.
+	- `VITE_API_BASE_URL=https://www.tadak.site
+	- `GITHUB_CALLBACK_URL=https://www.tadak.site/api/auth/github/return`
+
+### 4. 자동 갱신 설정
+- Let's Encrypt 인증서는 90일마다 만기되므로, 자동 갱신 타이머를 확인한다.
+	- `sudo systemctl status certbot.timer`
+	- 만약 인증서 만료가 30일 이내로 다가오면, 별도의 명령어 입력 없이 자동으로 새 인증서를 발급받고 Nginx에 적용까지 마친다.
+
+### 5. Certbot 재실행 및 서비스 재시작
+```
+sudo certbot --nginx -d tadak.site -d www.tadak.site
+docker-compose -f docker-compose.prod.yml up -d --build
+```
+서버에서 `sudo certboot --nginx..` 명령어를 성공적으로 실행하면, 
+Certbot이 서버에 있는 Nginx 설정 파일(보통 `/etc/nginx/sites-enabled/default`)을 자동으로 다음과 같이 수정한다.
+- `listen 443 ssl;` 포트 추가
+- SSL 인증서 경로 (`ssl_certificate`, `ssl_certificate_key`) 추가
+- HTTP(80)로 들어오면 HTTPS(443)로 보내주는 `return 301 https://...` 코드 추가
+- https://www.tadak.site/ 접속 성공
