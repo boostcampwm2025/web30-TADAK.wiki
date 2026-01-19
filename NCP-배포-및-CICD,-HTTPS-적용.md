@@ -17,7 +17,7 @@
 
 ### **CICD 워크플로우 자동 배포 흐름도 (Deployment Flow)**
 1. CI/CD의 정합성
-- rsync와 docker compose --build 조합을 통해 프론트엔드와 백엔드 모두 최신 소스 코드가 즉시 반영되도록 설계했다.
+- `rsync`와 `docker compose --build` 조합을 통해 프론트엔드와 백엔드 모두 최신 소스 코드가 즉시 반영되도록 설계했다.
 
 <img alt="GitHub CI_CD GCR Pipeline-2026-01-19-131037" src="https://github.com/user-attachments/assets/bf9e9bec-5bd3-44d8-a099-9007a9f27be8" />
 
