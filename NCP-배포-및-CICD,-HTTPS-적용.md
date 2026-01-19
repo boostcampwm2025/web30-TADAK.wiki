@@ -1,6 +1,14 @@
 - 작성일: 2026.01.18
 - 작성자: 김다연
 
+> **Nginx(호스트) + Docker Compose(컨테이너) 트래픽 흐름도**
+프론트엔드는 Nginx가 직접 서빙하고, 백엔드는 Docker 네트워크로 전달
+<img width="5772" height="4421" alt="GitHub CI_CD GCR Pipeline-2026-01-19-130912" src="https://github.com/user-attachments/assets/fd8156fd-df0d-433e-a86c-d041a915fb15" />
+
+> **CICD 워크플로우 자동 배포 흐름도 (Deployment Flow)**
+<img width="5790" height="6025" alt="GitHub CI_CD GCR Pipeline-2026-01-19-131037" src="https://github.com/user-attachments/assets/bf9e9bec-5bd3-44d8-a099-9007a9f27be8" />
+
+
 > https://guide.ncloud-docs.com/docs/server-overview
 ## NCP 서버 생성
 ### 1. VPC 생성
@@ -228,7 +236,10 @@ sudo chown -R www-data:www-data /var/www/port30
 
 5) 브라우저에서 `http://서버IP` 접속 시 프론트가 뜬다.
 
+---
+
 ## CICD 적용
+
 dev 브랜치를 기준으로 GitHub Actions를 활용한 자동 배포를 적용한다.
 
 ### 1. GitHub Secrets 설정
