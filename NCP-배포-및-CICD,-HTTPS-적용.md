@@ -355,3 +355,5 @@ Host tadak
 ```
 ssh tadak
 ```
+
+<img width="682" height="744" alt="image" src="https://github.com/user-attachments/assets/b288185f-e9ee-4eeb-9ea3-e2b541ce3f43" />
