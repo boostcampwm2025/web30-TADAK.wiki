@@ -322,3 +322,36 @@ Certbot이 서버에 있는 Nginx 설정 파일(보통 `/etc/nginx/sites-enable
 - SSL 인증서 경로 (`ssl_certificate`, `ssl_certificate_key`) 추가
 - HTTP(80)로 들어오면 HTTPS(443)로 보내주는 `return 301 https://...` 코드 추가
 - https://www.tadak.site/ 접속 성공
+
+## 비밀번호 없이 SSH 원격 접속하기 (PEM Key 생성)
+매번 비밀번호를 입력하는 대신 .pem 키(SSH Key)를 사용하여 서버에 접속하는 방법은 훨씬 보안이 뛰어나고 편리하다.
+### 1. PEM 파일 권한 설정 (필수)
+SSH 키 파일은 보안상 소유자 외에 다른 사람이 읽을 수 없어야 작동한다. 터미널에서 .pem 파일이 있는 폴더로 이동하여 권한을 수정해 준다.
+```
+chmod 400 port30-key.pem
+```
+### 2. 키를 사용하여 접속하기
+-i 옵션을 사용하여 키 파일 경로를 지정하면 비밀번호 없이 접속된다.
+
+```
+ssh -i port30-key.pem root@223.130.160.245
+```
+
+### 3. 더 편하게 접속하기 (ssh config 설정)
+매번 키 파일 경로와 IP를 적는 대신, 별명을 사용하여 ssh tadak 만으로 접속할 수 있게 설정하는 것이 가장 추천하는 방식이다.
+``
+nano ~/.ssh/config
+```
+내용 추가
+```
+Host tadak
+    HostName 223.130.160.245
+    User root
+    # PEM 파일이 현재 Downloads 폴더에 있다면 아래처럼 작성
+    IdentityFile ~/Downloads/port30-key.pem
+```
+
+저장 후 접속: 이제 터미널 어디서든 아래 짧은 명령어로 접속이 가능하다.
+```
+ssh tadak
+```
