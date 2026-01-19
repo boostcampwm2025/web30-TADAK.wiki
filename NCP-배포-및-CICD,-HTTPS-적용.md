@@ -3,10 +3,22 @@
 
 ### **Nginx(호스트) + Docker Compose(컨테이너) 트래픽 흐름도**
 
-- 프론트엔드는 Nginx가 직접 서빙하고, 백엔드는 Docker 네트워크로 전달
+프론트엔드는 Nginx가 직접 서빙하고, 백엔드는 Docker 네트워크로 전달
+
+1. Nginx의 이중 역할
+- Static Server: React/Vite 빌드 결과물(dist)을 호스트 경로에서 직접 사용자에게 전달하여 속도가 빠르다.
+- Reverse Proxy: /api나 /socket.io 요청을 도커 컨테이너 내부의 NestJS 서버로 안전하게 전달한다.
+
+2. 도커 내부 네트워크
+- DB(MySQL, Redis)는 외부로 포트를 개방하지 않고, api와 judge 컨테이너만 접근할 수 있어 보안이 강력하다.
+
+
 <img alt="GitHub CI_CD GCR Pipeline-2026-01-19-130912" src="https://github.com/user-attachments/assets/fd8156fd-df0d-433e-a86c-d041a915fb15" />
 
 ### **CICD 워크플로우 자동 배포 흐름도 (Deployment Flow)**
+1. CI/CD의 정합성
+- rsync와 docker compose --build 조합을 통해 프론트엔드와 백엔드 모두 최신 소스 코드가 즉시 반영되도록 설계했다.
+
 <img alt="GitHub CI_CD GCR Pipeline-2026-01-19-131037" src="https://github.com/user-attachments/assets/bf9e9bec-5bd3-44d8-a099-9007a9f27be8" />
 
 ---
