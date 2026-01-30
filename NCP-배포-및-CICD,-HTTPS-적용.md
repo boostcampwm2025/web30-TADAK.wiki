@@ -1,6 +1,7 @@
 - 작성일: 2026.01.18
 - 작성자: 김다연
-- 관련 PR: https://github.com/boostcampwm2025/web30-TADAK/pull/147
+- 관련 PR: #147
+
 ### **Nginx(호스트) + Docker Compose(컨테이너) 트래픽 흐름도**
 
 프론트엔드는 Nginx가 직접 서빙하고, 백엔드는 Docker 네트워크로 전달
