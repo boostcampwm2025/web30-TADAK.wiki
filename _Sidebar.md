@@ -32,7 +32,7 @@
 
 ## 📝 회의록
 
-<details open>
+<details>
 <summary><b>📅 Week 1</b></summary>
 
 - [2025.12.09](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.09)
@@ -42,7 +42,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📅 Week 2</b></summary>
 
 - [2025.12.15](https://github.com/boostcampwm2025/web30-TADAK/wiki/2025.12.15)
@@ -51,7 +51,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📅 Week 3</b></summary>
 
 - [2026.01.05](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.05)
@@ -62,7 +62,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📅 Week 4</b></summary>
 
 - [2026.01.12](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.12)
@@ -73,7 +73,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📅 Week 5</b></summary>
 
 - [2026.01.19](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.19)
@@ -84,7 +84,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📅 Week 6</b></summary>
 
 - [2026.01.26](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.26)
