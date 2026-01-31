@@ -8,8 +8,11 @@
 
 ---
 
-## ✅ 데이터 구조
+## 📊 설계 문서
 - [ERD](https://github.com/boostcampwm2025/web30-TADAK/wiki/ERD)
+- [사용자 시나리오]()
+- [피그마](https://www.figma.com/design/LOLxiJhuADZiIfZIBgd5m6/PORT-30?node-id=0-1&t=CyOqnJrTxrZL8Coy-1)
+- [API 명세서](https://www.notion.so/2cb19e920f6080259073dee8a45be4a0?source=copy_link)
 
 ---
 
