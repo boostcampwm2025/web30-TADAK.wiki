@@ -110,5 +110,5 @@
 ---
 
 ## 🔗 유용한 링크
-- [GitHub Repository](https://github.com/boostcampwm2025/web30-TADAK)
-- [Notion](https://www.notion.so/web30-2c319e920f6080b2908dfb28ba83275a?source=copy_link)
+- [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/boostcampwm2025/web30-TADAK)
+- [![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)](https://www.notion.so/web30-2c319e920f6080b2908dfb28ba83275a?source=copy_link)
