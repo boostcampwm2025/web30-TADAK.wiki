@@ -17,6 +17,13 @@
 
 ---
 
+## 🏗 아키텍처
+- [인프라 다이어그램](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [채점 서버 아키텍처](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%B1%84%EC%A0%90-%EC%84%9C%EB%B2%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [소켓 통신 흐름](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0-%ED%9D%90%EB%A6%84)
+
+---
+
 ## 📊 설계 문서
 - [ERD](https://github.com/boostcampwm2025/web30-TADAK/wiki/ERD)
 - [사용자 시나리오](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
