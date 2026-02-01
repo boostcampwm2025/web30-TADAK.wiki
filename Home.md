@@ -1,7 +1,7 @@
 # 🎮 TADAK                                                                                                                                                    
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/1e97a5ca-c2d5-48b7-a919-1b0c0acfca7b" alt="TadakLogoGif" width="200">
+<img src="https://github.com/user-attachments/assets/1e97a5ca-c2d5-48b7-a919-1b0c0acfca7b" alt="TadakLogoGif" width="600">
 </p>
 
 <p align="center">
