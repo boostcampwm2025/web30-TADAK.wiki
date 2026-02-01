@@ -2,6 +2,17 @@
 
 ---
 
+## 🎯 기능
+- [주요 기능](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EA%B8%B0%EB%8A%A5)
+
+---
+
+## 📑 서비스 기획
+- [서비스 기획서](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [시니어 리뷰어 피드백](https://www.notion.so/2f919e920f6080d4bea2c6e445472dd8?source=copy_link)
+
+---
+
 ## 📋 프로젝트 가이드
 - 📌 [그라운드룰](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 - 🔀 [컨벤션](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
