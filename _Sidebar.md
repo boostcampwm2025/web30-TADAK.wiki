@@ -29,6 +29,7 @@
 
 ## ❇️ 설계 문서
 - [ERD](https://github.com/boostcampwm2025/web30-TADAK/wiki/ERD)
+- [Redis 데이터 구조](https://github.com/boostcampwm2025/web30-TADAK/wiki/Redis-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%EC%A1%B0)
 - [사용자 시나리오](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [피그마](https://www.figma.com/design/LOLxiJhuADZiIfZIBgd5m6/PORT-30?node-id=0-1&t=CyOqnJrTxrZL8Coy-1)
 - [API 명세서](https://www.notion.so/2cb19e920f6080259073dee8a45be4a0?source=copy_link)
