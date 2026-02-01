@@ -19,14 +19,6 @@
 
 ---
 
-## 🛠 기술 문서
-- [OAuth 로그인 구현](https://github.com/boostcampwm2025/web30-TADAK/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)
-- [매칭 시스템](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C)
-- [실시간 관전 채팅 & 시스템 알림](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B4%80%EC%A0%84-%EC%B1%84%ED%8C%85-&-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%8C%EB%A6%BC)
-- [Docker 기반의 코드 실행 환경 개발](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C)
-- [NCP 배포 및 CI/CD, HTTPS 적용](https://github.com/boostcampwm2025/web30-TADAK/wiki/NCP-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-CICD,-HTTPS-%EC%A0%81%EC%9A%A9)
-
----
 
 ## 🏗 아키텍처
 - [인프라 다이어그램](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
@@ -35,7 +27,7 @@
 
 ---
 
-## 📊 설계 문서
+## ❇️ 설계 문서
 - [ERD](https://github.com/boostcampwm2025/web30-TADAK/wiki/ERD)
 - [사용자 시나리오](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [피그마](https://www.figma.com/design/LOLxiJhuADZiIfZIBgd5m6/PORT-30?node-id=0-1&t=CyOqnJrTxrZL8Coy-1)
@@ -43,8 +35,12 @@
 
 ---
 
-## 📚 개발 일지
-- [개발 일지](개발-일지)
+## 🛠 개발 및 기술 문서
+- [OAuth 로그인 구현](https://github.com/boostcampwm2025/web30-TADAK/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)
+- [매칭 시스템](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+- [실시간 관전 채팅 & 시스템 알림](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B4%80%EC%A0%84-%EC%B1%84%ED%8C%85-&-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%8C%EB%A6%BC)
+- [Docker 기반의 코드 실행 환경 개발](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C)
+- [NCP 배포 및 CI/CD, HTTPS 적용](https://github.com/boostcampwm2025/web30-TADAK/wiki/NCP-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-CICD,-HTTPS-%EC%A0%81%EC%9A%A9)
 
 ---
 
