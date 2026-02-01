@@ -1,4 +1,4 @@
-## ⛳️ [Wiki Home](https://github.com/boostcampwm2025/web30-TADAK/wiki)
+## 🤍 [Wiki Home](https://github.com/boostcampwm2025/web30-TADAK/wiki)
 
 ---
 
