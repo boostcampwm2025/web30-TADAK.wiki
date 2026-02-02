@@ -109,6 +109,12 @@
 - [2026.01.30](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.01.30)
 </details>
 
+<details>
+<summary><b>📅 Week 7</b></summary>
+
+- [2026.02.02](https://github.com/boostcampwm2025/web30-TADAK/wiki/2026.02.02)
+</details>
+
 ---
 
 ## 🔗 유용한 링크
