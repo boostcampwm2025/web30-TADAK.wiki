@@ -11,12 +11,12 @@ TADAK에서 Redis는 실시간 데이터 관리를 위해 사용됩니다. 매�
 | Key Pattern | Type | 용도 | TTL |
 |-------------|------|------|-----|
 | `matching:queue` | Sorted Set | 매칭 대기열 | - |
-| `matching:user:{userId}` | Hash | 대기 유저 상세 정보 | 1시간 |
+| `matching:user:{userId}` | Hash | 대기 유저 상세 정보 | 2시간 |
 | `matching:recent_wait_times` | List | 최근 매칭 대기 시간 기록 | - |
 | `matching:active_battles` | Set | 진행 중인 배틀 ID 목록 | - |
-| `battle:{battleId}` | String (JSON) | 배틀 상태 정보 | - |
-| `battle:room:{roomId}` | String | roomId → battleId 매핑 | - |
-| `room:{roomId}:info` | String (JSON) | 방 정보 | - |
+| `battle:{battleId}` | String (JSON) | 배틀 상태 정보 | 2시간 |
+| `battle:room:{roomId}` | String | roomId → battleId 매핑 | 2시간 |
+| `room:{roomId}:info` | String (JSON) | 방 정보 | 2시간 |
 
 ---
 
