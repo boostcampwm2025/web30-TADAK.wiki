@@ -42,7 +42,7 @@
 - [실시간 관전 채팅 & 시스템 알림](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B4%80%EC%A0%84-%EC%B1%84%ED%8C%85-&-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%8C%EB%A6%BC)
 - [Docker 기반의 코드 실행 환경 개발](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C)
 - [NCP 배포 및 CI/CD, HTTPS 적용](https://github.com/boostcampwm2025/web30-TADAK/wiki/NCP-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-CICD,-HTTPS-%EC%A0%81%EC%9A%A9)
-- [SSH ](https://github.com/boostcampwm2025/web30-TADAK/wiki/SSH-%EB%AC%B4%EC%B0%A8%EB%B3%84-%EB%8C%80%EC%9E%85(Bruteforce)-%EA%B3%B5%EA%B2%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B3%B4%EC%95%88-%EA%B0%95%ED%99%94_
+- [SSH 무차별 대입(Bruteforce) 공격에 대한 보안 강화](https://github.com/boostcampwm2025/web30-TADAK/wiki/SSH-%EB%AC%B4%EC%B0%A8%EB%B3%84-%EB%8C%80%EC%9E%85(Bruteforce)-%EA%B3%B5%EA%B2%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B3%B4%EC%95%88-%EA%B0%95%ED%99%94_)
 
 ---
 
