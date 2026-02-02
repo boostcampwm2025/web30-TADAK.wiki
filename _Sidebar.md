@@ -45,6 +45,11 @@
 
 ---
 
+## ⚡ 성능 개선
+- [동시성 트랜잭션](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98)
+
+---
+
 ## 📝 회의록
 
 <details>
