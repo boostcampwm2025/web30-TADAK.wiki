@@ -43,6 +43,9 @@
 - [Docker 기반의 코드 실행 환경 개발](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C)
 - [NCP 배포 및 CI/CD, HTTPS 적용](https://github.com/boostcampwm2025/web30-TADAK/wiki/NCP-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-CICD,-HTTPS-%EC%A0%81%EC%9A%A9)
 - [SSH 무차별 대입(Bruteforce) 공격에 대한 보안 강화](https://github.com/boostcampwm2025/web30-TADAK/wiki/SSH-%EB%AC%B4%EC%B0%A8%EB%B3%84-%EB%8C%80%EC%9E%85(Bruteforce)-%EA%B3%B5%EA%B2%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B3%B4%EC%95%88-%EA%B0%95%ED%99%94)
+- [트래픽 확장을 고려한 서버 역할 분리](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%84%9C%EB%B2%84-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%A6%AC)
+- [Docker 기반 코드 실행 보안](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%EB%B3%B4%EC%95%88)
+- [이벤트 기반 비동기 통신](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%86%B5%EC%8B%A0)
 
 ---
 
