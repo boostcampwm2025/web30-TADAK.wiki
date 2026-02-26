@@ -70,7 +70,7 @@ vm2는 구현 속도는 빠르지만 언어 확장이 막혀 있고, 시스템 �
 
 ## 최종 아키텍처
 
-<img width="4787" height="2779" alt="image" src="https://github.com/user-attachments/assets/c9e03edc-2544-45ec-bc8b-9c1114edb84e" />
+<img alt="image" src="https://github.com/user-attachments/assets/c9e03edc-2544-45ec-bc8b-9c1114edb84e" />
 
 ## 적용된 보안 설정
 
