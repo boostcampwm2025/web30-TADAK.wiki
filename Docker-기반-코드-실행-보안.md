@@ -1,6 +1,7 @@
 # 보안과 확장성을 고려한 Docker 기반 코드 실행 환경
 
 - 작성일: 2026.01
+- 관련 글: [Docker 기반의 코드 실행 환경 개발](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C)
 
 ## 배경
 
