@@ -46,6 +46,7 @@
 - [트래픽 확장을 고려한 서버 역할 분리](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%84%9C%EB%B2%84-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%A6%AC)
 - [Docker 기반 코드 실행 보안](https://github.com/boostcampwm2025/web30-TADAK/wiki/Docker-%EA%B8%B0%EB%B0%98-%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%EB%B3%B4%EC%95%88)
 - [이벤트 기반 비동기 통신](https://github.com/boostcampwm2025/web30-TADAK/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%86%B5%EC%8B%A0)
+- [채점 서버 스케일 아웃 성능 분석](https://github.com/boostcampwm2025/web30-TADAK/wiki/scale-out)
 
 ---
 
